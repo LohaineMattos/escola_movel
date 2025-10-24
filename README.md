@@ -82,20 +82,33 @@ O servidor estará disponível em `http://localhost:3001`.
 
 ## Telas
 
-### Tela de Login
+### Login
 
-![tela login](https://github.com/GuilhermeCanina/escolamobile/blob/c475f948232a5819f28716e08f0f74a70c4fe222/imagens/login%20-%20tela.png)
+<img width="315" height="694" alt="image" src="https://github.com/user-attachments/assets/11cf8578-0193-4833-8d35-2175785b6b50" />
 
-### Tela Dashboard
+### Login-Erro
 
-![Dasboard](https://github.com/GuilhermeCanina/escolamobile/blob/142df146f98ec4134adf45d601392acdc8a8f1cf/imagens/dashboard%20-%20tela.png)
+<img width="316" height="663" alt="image" src="https://github.com/user-attachments/assets/1da33056-e848-483a-ba7a-0c794586bc24" />
 
-### Tela Cadastro
+### Turmas
 
-![Cadastro de Atividade](https://github.com/GuilhermeCanina/escolamobile/blob/142df146f98ec4134adf45d601392acdc8a8f1cf/imagens/Cadastrar%20Atividades%20-%20Tela.png)
+<img width="319" height="691" alt="image" src="https://github.com/user-attachments/assets/6ec5e69c-47eb-4a4d-a0fe-09867ae4021e" />
 
-![Cadastro Turma](https://github.com/GuilhermeCanina/escolamobile/blob/142df146f98ec4134adf45d601392acdc8a8f1cf/imagens/Cadastrar%20Turma%20-%20Tela.png)
+### Cadastro-turmas
 
-### Tela Atividades
+<img width="323" height="694" alt="image" src="https://github.com/user-attachments/assets/10d61cbe-8b64-4e6c-9494-639b1cef93f0" />
 
-![Tela Atividades](https://github.com/GuilhermeCanina/escolamobile/blob/142df146f98ec4134adf45d601392acdc8a8f1cf/imagens/Atividades%20-%20Tela.png)
+### Excluir Turma
+
+<img width="315" height="674" alt="image" src="https://github.com/user-attachments/assets/609457ef-b310-4bc6-88e1-b493f2563e88" />
+
+### Atividades
+
+<img width="317" height="701" alt="image" src="https://github.com/user-attachments/assets/e19704d2-7be6-4827-8d1c-4e9d4dbc7253" />
+
+### Cadastro-atividades
+
+<img width="317" height="703" alt="image" src="https://github.com/user-attachments/assets/96c4d2e1-9009-4c5e-b081-bd8174dea42d" />
+
+#### Feito por: Lohaine Vitória de Mattos Silva
+ 
